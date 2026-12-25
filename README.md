@@ -16,7 +16,7 @@
 
 <p align="center">-𝟭𝟲 ⠀ 𝗗𝗡𝗜⠀ ノ⠀ 𝗜𝗪𝗘𝗖</p>
 
-⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ᯓ⠀⠀+ [basic dni](https://basic-dni.crd.co/) 
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀ᯓ⠀⠀+ [basic dni](https://basic-dni.crd.co/) .
 
 <p align="center">│</p>
 <p align="center">''⠀SUPERDUPER ⠀COOL ⠀PEOPLE !! ''</p>

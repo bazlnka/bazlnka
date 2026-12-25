@@ -10,7 +10,7 @@
 
 <p align="center">︵⠀⠀-ˋ⠀ MAIN FANDOMS / HYPERFIXATIONS !!⠀⠀⠀ ݁</p>
 
-<p align="center">𝗕𝗙𝗗𝗜, 𝗠𝗛𝗔, 𝗘𝗪,⠀⠀... fs, sp, lng, vld</p>
+<p align="center">𝗕𝗙𝗗𝗜, 𝗠𝗛𝗔,⠀⠀... ew, fs, sp, lng, vld</p>
 
 <p align="center"><img width="25" height="25" src="https://media.tenor.com/a6s7EUaD2bcAAAAi/sparkles-glitter.gif" alt=""></p>
 

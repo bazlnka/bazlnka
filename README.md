@@ -15,7 +15,7 @@
 <p align="center"><img width="25" height="25" src="https://media.tenor.com/a6s7EUaD2bcAAAAi/sparkles-glitter.gif" alt=""></p>
 
 <p align="center">-𝟭𝟲 ⠀ 𝗗𝗡𝗜⠀ ノ⠀ 𝗜𝗪𝗘𝗖</p>
-
+<p align="center">│</p>
 <p align="center">''⠀SUPERDUPER ⠀COOL ⠀PEOPLE !! ''</p>
 
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀@mvrie @𝙘𝙤𝙨𝙢𝙤𝙥𝙞𝙡𝙡𝙚𝙙 @c4taclysmic @𝙇𝙀𝘼𝙁𝙋𝙄𝙉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
